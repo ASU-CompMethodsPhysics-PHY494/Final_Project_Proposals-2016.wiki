@@ -5,7 +5,7 @@ The following list contains projects that were pitched to the class on 2016-04-0
 The notes for each of these projects are almost certainly incomplete and were hastily taken during the presentations. Links to the proposals will be coming.
 
 1. [[PHY201 problem solver]] (Nik O'Brien)
-2. [[Dark matter and the galactic curve problem]] (Alex Warren)
+2. [[Modified Newtonian Gravity]] (Alex Warren)
 3. [[Synthesizer in Python]] (Charles Fortune)
 4. [[ATLAS mission]] (Bobby Hackett)
 5. [[Python coding sound keyboard]] (Skyler Hugo)
