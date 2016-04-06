@@ -3,6 +3,9 @@
 * get it to a stable orbit (Lagrange point)
 * (also Astrobiology class project)
 
+# Background
+* [proposal (PDF)](https://github.com/ASU-CompMethodsPhysics-PHY494/Final_Project_Proposals/blob/master/ATLAS/ATLAS_proposal.pdf)
+
 # Approach
 * solar system (important bodies), classical Newtonian gravity
 * Verlet integrator

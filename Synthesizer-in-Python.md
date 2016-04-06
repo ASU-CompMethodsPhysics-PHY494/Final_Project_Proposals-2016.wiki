@@ -1,6 +1,9 @@
 * Charles Fortune
 * digital processor: create a python synthesiser
 
+# Background
+* [proposal (PDF)](https://github.com/ASU-CompMethodsPhysics-PHY494/Final_Project_Proposals/blob/master/Synthesizer/Synthesizer_proposal.pdf)
+
 # Approach
 * start with a regular waveform (eg simple sine)
 * modify waveform (with well defined mathematical models), phase shift, ...

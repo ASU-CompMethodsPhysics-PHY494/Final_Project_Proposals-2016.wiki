@@ -2,6 +2,8 @@
 * Is the object "Rama" going to collide with Earth? (Science fiction)
 * Can we decide if an object (like NEOs) will collide with Earth?
 
+# Background
+* [proposal (PDF)](https://github.com/ASU-CompMethodsPhysics-PHY494/Final_Project_Proposals/blob/master/CollisionWithRama/CollisionWithRama_proposal.pdf)
 
 # Approach
 1. solar system with Newtonian Gravity, velocity verlet (2D in plane)

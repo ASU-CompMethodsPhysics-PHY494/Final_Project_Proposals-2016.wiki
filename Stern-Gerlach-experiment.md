@@ -2,6 +2,9 @@
 * Stern Gerlach experiment
 * simulate the experiment: total spin 1/2 particle in a inhomogenous B-field
 
+# Background
+* [proposal (PDF)](https://github.com/ASU-CompMethodsPhysics-PHY494/Final_Project_Proposals/blob/master/SternGerlachExperiment/SternGerlachExperiment_proposal.pdf)
+
 # Approach
 * simulate classically (magnetic dipole)
 * simulate semi-quantum mechanically (perhaps as a wave packet?)

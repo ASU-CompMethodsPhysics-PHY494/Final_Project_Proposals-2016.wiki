@@ -3,6 +3,9 @@
 * Simulate galaxy with and without dark matter using Newtonian gravity
 * How is the mass distributed? 
 
+# Background
+* [proposal (PDF)](https://github.com/ASU-CompMethodsPhysics-PHY494/Final_Project_Proposals/blob/master/DarkMatter/DarkMatter_proposal.pdf)
+
 # Approach
 Split into particles. (Cannot simulate  billions of particles)
 * N-body many particle simulation.

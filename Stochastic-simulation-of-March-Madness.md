@@ -2,6 +2,9 @@
 * "Monte Carlo" stochastic simulation of March Madness 2016 tournament
 * How often does every team win? How often will the n-seeded win?
 
+# Background
+* [proposal (PDF)](https://github.com/ASU-CompMethodsPhysics-PHY494/Final_Project_Proposals/blob/master/SternGerlachExperiment/SternGerlachExperiment_proposal.pdf)
+
 # Approach
 * gather stats (win/loss, historical, seeding, ....)
 * simulate matches and decide who wins through random numbers
