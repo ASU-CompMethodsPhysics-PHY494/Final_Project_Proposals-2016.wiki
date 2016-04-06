@@ -1,5 +1,5 @@
 * Alex Warren
-* problem: how to explain rotation of galaxies data without(>) dark matter
+* problem: how to explain rotation of galaxies data without dark matter
 * use modified Newtonian gravity model (MOND)
 
 ## Approach
