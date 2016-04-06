@@ -20,4 +20,4 @@ The notes for each of these projects are almost certainly incomplete and were ha
 
 ## Asking questions
 
-[Raise an issue](https://github.com/ASU-CompMethodsPhysics-PHY494/Final_Project_Proposals/issues) for a project if you have questions. Include the project proposer's GitHub username in the comment (see list above, `@username`), e.g. `@orbeckst` to get your instructor's attention, or `@ianmkenney` for your TA.
+[Raise an issue](https://github.com/ASU-CompMethodsPhysics-PHY494/Final_Project_Proposals/issues) for a project if you have questions. Include the project proposer's GitHub username in the comment (see list above, `@username`), e.g. [@orbeckst](https://github.com/orbeckst/) to get your instructor's attention, or [@ianmkenney](https://github.com/ianmkenney) for your TA.
