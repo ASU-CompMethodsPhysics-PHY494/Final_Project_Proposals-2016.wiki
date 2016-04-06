@@ -1,6 +1,10 @@
 * Ashley Mascareno
 * Is it possible to that certain well-known physical laws (reaction-diffusion equations) are sufficient to account for "complex" textures and patterns in nature?
 
+# Background material
+* [Turing Patterns: Pitch Presentation (PDF)](https://github.com/ASU-CompMethodsPhysics-PHY494/Final_Project_Proposals/blob/master/TuringPatterns/Turing_Pitch_Presentation_PHY494_Mascareno.pdf)
+* [Turing Patterns: Proposal (PDF)](https://github.com/ASU-CompMethodsPhysics-PHY494/Final_Project_Proposals/blob/master/TuringPatterns/Turing_Pitch_PHY494_Mascareno.pdf)
+
 # Approach
 Solve Turing's reaction-diffusion equations (partial differential):
 * discretize Turing equations
