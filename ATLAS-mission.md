@@ -10,7 +10,6 @@
 # Objectives
 1. simulation of solar system
 2. spacecraft trajectory
-3. 
-4.
-5. add propulsion
-6. 
+3. add propulsion 
+4. calculate energy requirements
+5. bonus: stable orbit at a Lagrange point
