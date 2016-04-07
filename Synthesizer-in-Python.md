@@ -1,5 +1,5 @@
 * Charles Fortune
-* digital processor: create a python synthesiser
+* **digital signal processor**: create a python synthesiser
 
 # Background
 * [proposal (PDF)](https://github.com/ASU-CompMethodsPhysics-PHY494/Final_Project_Proposals/blob/master/Synthesizer/Synthesizer_proposal.pdf)
