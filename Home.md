@@ -7,7 +7,7 @@ The notes for each of these projects are almost certainly incomplete and were ha
 1. [[PHY201 problem solver]] (Nik O'Brien, `@N-Obrien`)
 2. [[Modified Newtonian Gravity]] ~~(Alex Warren, `@awarren9`)~~
 3. [[Digital Signal Processor|Synthesizer in Python]] (Charles Fortune, `@Izymandias`), *team complete*
-4. [[ATLAS mission]] (Bobby Hackett, `@BobbyPhysics`)
+4. [[ATLAS mission]] (Bobby Hackett, `@BobbyPhysics`), *team complete*
 5. [[Python coding sound keyboard]] ~~(Skyler Hugo, `@SkyHugo`)~~
 6. [[Stern-Gerlach experiment]] (Andrew Durkiewicz, `@andrewdurkiewicz`), *team complete*
 7. [[Stochastic simulation of March Madness]] ~~(Layne Bradshaw, `@lnbradsh`)~~
