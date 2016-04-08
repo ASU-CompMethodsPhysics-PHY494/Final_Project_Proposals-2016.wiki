@@ -4,18 +4,18 @@ The following list contains projects that were pitched to the class on 2016-04-0
 
 The notes for each of these projects are almost certainly incomplete and were hastily taken during the presentations. Links to the proposals (and the pitch slides were available) are included in the *Background* section on each page and within the repository.
 
-1. [[PHY201 problem solver]] (Nik O'Brien, `@N-Obrien`)
-2. [[Modified Newtonian Gravity]] ~~(Alex Warren, `@awarren9`)~~
-3. [[Digital Signal Processor|Synthesizer in Python]] (Charles Fortune, `@Izymandias`), *team complete*
-4. [[ATLAS mission]] (Bobby Hackett, `@BobbyPhysics`), *team complete*
-5. [[Python coding sound keyboard]] ~~(Skyler Hugo, `@SkyHugo`)~~
-6. [[Stern-Gerlach experiment]] (Andrew Durkiewicz, `@andrewdurkiewicz`), *team complete*
-7. [[Stochastic simulation of March Madness]] ~~(Layne Bradshaw, `@lnbradsh`)~~
-8. [[Dark matter's influence on a typical galaxy]] ~~(Jordan Boyd, `@jbboyd`)~~
-9. [[Rendezvous with Rama: collisions in space]] (Andy Winhold, `@andywinhold`), *team complete*
-10. [[Simulation of Counting Strategy in Black Jack]] (Ryan Heilman, `@rhheilma`), *team complete*
-11. [[Fluid dynamics in 2D]] ~~(Nathan Simon, `@ion201`)~~
-12. [[Simulating Reaction-Diffusion Textures Using Turing's Equations]] ~~(Ashley Mascareno, `@aamascar`)~~
+1. [[PHY201 problem solver]] (`@N-Obrien`)
+2. [[Modified Newtonian Gravity]] ~~(`@awarren9`)~~
+3. [[Digital Signal Processor|Synthesizer in Python]] (`@Izymandias`), *team complete*
+4. [[ATLAS mission]] (B`@BobbyPhysics`), *team complete*
+5. [[Python coding sound keyboard]] ~~(`@SkyHugo`)~~
+6. [[Stern-Gerlach experiment]] (`@andrewdurkiewicz`), *team complete*
+7. [[Stochastic simulation of March Madness]] ~~(`@lnbradsh`)~~
+8. [[Dark matter's influence on a typical galaxy]] ~~(`@jbboyd`)~~
+9. [[Rendezvous with Rama: collisions in space]] (`@andywinhold`), *team complete*
+10. [[Simulation of Counting Strategy in Black Jack]] (`@rhheilma`), *team complete*
+11. [[Fluid dynamics in 2D]] ~~(`@ion201`)~~
+12. [[Simulating Reaction-Diffusion Textures Using Turing's Equations]] ~~(`@aamascar`)~~
 
 *Any* of the projects can be selected, even if the person who originally proposed it has already joined another project (these "orphaned" projects are indicated by ~~crossed out names~~).
 
