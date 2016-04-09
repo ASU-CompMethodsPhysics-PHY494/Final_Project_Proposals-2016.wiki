@@ -4,7 +4,7 @@ The following list contains projects that were pitched to the class on 2016-04-0
 
 The notes for each of these projects are almost certainly incomplete and were hastily taken during the presentations. Links to the proposals (and the pitch slides were available) are included in the *Background* section on each page and within the repository.
 
-1. [[PHY201 problem solver]] (`@N-Obrien`)
+1. [[PHY201 problem solver]] (`@N-Obrien`), *team complete*
 2. [[Modified Newtonian Gravity]] ~~(`@awarren9`)~~
 3. [[Digital Signal Processor|Synthesizer in Python]] (`@Izymandias`), *team complete*
 4. [[ATLAS mission]] (`@BobbyPhysics`), *team complete*
