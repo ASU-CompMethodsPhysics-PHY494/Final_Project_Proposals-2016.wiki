@@ -10,7 +10,7 @@ The notes for each of these projects are almost certainly incomplete and were ha
 4. [[ATLAS mission]] (`@BobbyPhysics`), *team complete*
 5. [[Python coding sound keyboard]] ~~(`@SkyHugo`)~~
 6. [[Stern-Gerlach experiment]] (`@andrewdurkiewicz`), *team complete*
-7. [[Stochastic simulation of March Madness]] ~~(`@lnbradsh`)~~
+7. [[Stochastic simulation of March Madness]] ~~(`@lnbradsh`)~~ (`@bkatterm`)
 8. [[Dark matter's influence on a typical galaxy]] ~~(`@jbboyd`)~~
 9. [[Rendezvous with Rama: collisions in space]] (`@andywinhold`), *team complete*
 10. [[Simulation of Counting Strategy in Black Jack]] (`@rhheilma`), *team complete*
